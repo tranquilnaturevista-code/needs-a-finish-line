@@ -37,6 +37,10 @@ promises nothing to the reader; only winners get paid, and ranks
 being public is how make.fun runs. One idea, no stacked slogans,
 inside the 1-160 character gate.
 
+Revision note: re-read against the brief once more - "finish line"
+stays the single repeatable idea, and "closing today" is the one
+concrete reason to act now, so the line stands unchanged.
+
 The program validates the line against the gate before writing and
 reads the file back afterwards to confirm an exact match.
 """
